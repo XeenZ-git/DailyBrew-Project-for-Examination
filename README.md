@@ -2,7 +2,7 @@
 
 Final project for the course "Introduction to Web Design" (Manash Kozybayev North Kazakhstan University, International Campus).
 
-**Live site (Vercel):** https://[project].vercel.app
+**Live site (Vercel):** https://daily-brew-project-for-examination.vercel.app
 **Repository (GitHub):** https://github.com/XeenZ-git/DailyBrew-Project-for-Examination
 
 ## Purpose
